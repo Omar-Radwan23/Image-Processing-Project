@@ -1,0 +1,26 @@
+stage,study,method,params,split,n_images,mean_iou_largest,mean_iou_probe,acc50_probe,ms_per_image
+segmentation,baseline,trivial_127,-,dev,303,0.0572,0.0827,0.066,0.59
+segmentation,baseline,simple_otsu_open,-,dev,303,0.0541,0.0738,0.0561,0.33
+segmentation,detector,roberts,threshold=otsu,dev,303,0.1435,0.1082,0.099,3.31
+segmentation,detector,prewitt,threshold=otsu,dev,303,0.1475,0.0767,0.0528,3.37
+segmentation,detector,sobel,threshold=otsu,dev,303,0.1388,0.0818,0.0528,3.26
+segmentation,detector,sobel_gx,threshold=otsu,dev,303,0.0258,0.2399,0.2871,1.7
+segmentation,detector,laplacian,threshold=otsu,dev,303,0.1343,0.0966,0.0825,1.65
+segmentation,detector,log,threshold=otsu,dev,303,0.1344,0.065,0.0264,1.81
+segmentation,threshold,global_50,detector=sobel_gx,dev,303,0.024,0.2461,0.2937,1.8
+segmentation,threshold,global_100,detector=sobel_gx,dev,303,0.0069,0.186,0.1881,1.56
+segmentation,threshold,global_127,detector=sobel_gx,dev,303,0.0051,0.1426,0.1419,1.5
+segmentation,threshold,otsu,detector=sobel_gx,dev,303,0.0258,0.2399,0.2871,1.64
+segmentation,threshold,adaptive_mean_b15_c-10,detector=sobel_gx,dev,303,0.0152,0.2067,0.2244,1.94
+segmentation,threshold,adaptive_mean_b31_c-10,detector=sobel_gx,dev,303,0.0179,0.1782,0.1683,1.53
+segmentation,threshold,adaptive_mean_b31_c-30,detector=sobel_gx,dev,303,0.0066,0.2428,0.297,1.87
+segmentation,threshold,adaptive_gaussian_b15_c-10,detector=sobel_gx,dev,303,0.0131,0.2003,0.2046,2.57
+segmentation,threshold,adaptive_gaussian_b31_c-10,detector=sobel_gx,dev,303,0.0153,0.1985,0.2046,2.36
+segmentation,threshold,adaptive_gaussian_b31_c-30,detector=sobel_gx,dev,303,0.0066,0.2207,0.2739,2.16
+segmentation,linking,sobel_gx_otsu_hough,thr=40 len=15 gap=5,dev,303,0.1247,0.1934,0.2145,5.01
+segmentation,noise,roberts_gauss10,sigma=10 seed=42 otsu,dev,303,0.1306,0.0701,0.0429,7.7
+segmentation,noise,sobel_gx_gauss10,sigma=10 seed=42 otsu,dev,303,0.017,0.2345,0.2739,4.99
+segmentation,noise,log_gauss10,sigma=10 seed=42 otsu,dev,303,0.1449,0.0525,0.0231,5.72
+segmentation,noise,roberts_gauss25,sigma=25 seed=42 otsu,dev,303,0.0837,0.0018,0.0,7.54
+segmentation,noise,sobel_gx_gauss25,sigma=25 seed=42 otsu,dev,303,0.0438,0.0164,0.0099,4.83
+segmentation,noise,log_gauss25,sigma=25 seed=42 otsu,dev,303,0.1299,0.0111,0.0,4.83
