@@ -10,7 +10,7 @@ Automated traffic enforcement and smart parking access control systems require a
 | :--- | :--- | :--- | :--- |
 | **Tech Lead, Data & Baselines** | Omar Radwan | Omar-Radwan23 | `data.py`, `metrics.py`, `pipeline.py`, `configs/` |
 | **Enhancement Engineer** | Omar Elhalwany | omar1-elhalawany | `enhancement.py` |
-| **Restoration & Frequency Engineer** | Omar Othman | `@member3-username` | `restoration.py`, `frequency.py` |
+| **Restoration & Frequency Engineer** | Omar Othman | Othman-5 | `restoration.py`, `frequency.py` |
 | **Segmentation Engineer** | Mostafa Reda | ENG-Mostafa-Reda | `segmentation.py` |
 | **Morphology & Evaluation Engineer** | Mohamed Tarek | mohamedtttt | `morphology.py`, `evaluate.py`, `run_pipeline.py`, `app/` |
 
